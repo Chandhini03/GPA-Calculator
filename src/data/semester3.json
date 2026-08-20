@@ -1,0 +1,50 @@
+[
+    {
+        "code": "MA23C05",
+        "name": "Probability and Statistics",
+        "credits": 4,
+        "category": "BSC"
+    },
+    {
+        "code": "CS23301",
+        "name": "Software Engineering",
+        "credits": 3,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23302",
+        "name": "Data Structures",
+        "credits": 5,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23303",
+        "name": "Digital System Design",
+        "credits": 5,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23304",
+        "name": "Java Programming",
+        "credits": 5,
+        "category": "PCC"
+    },
+    {
+        "code": "SDC1",
+        "name": "Skill Development Course I",
+        "credits": 2,
+        "category": "SDC"
+    },
+    {
+        "code": "CS23U01",
+        "name": "Standards - Computer Science & Engg.",
+        "credits": 1,
+        "category": "UC"
+    },
+    {
+        "code": "UC23U01",
+        "name": "Universal Human Values",
+        "credits": 2,
+        "category": "UC"
+    }
+]

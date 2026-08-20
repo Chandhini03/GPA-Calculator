@@ -1,0 +1,50 @@
+[
+    {
+        "code": "MA23C03",
+        "name": "Linear Algebra and Numerical Methods",
+        "credits": 4,
+        "category": "BSC"
+    },
+    {
+        "code": "CS23401",
+        "name": "Database Management Systems",
+        "credits": 5,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23402",
+        "name": "Computer Architecture",
+        "credits": 4,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23403",
+        "name": "Full Stack Technologies",
+        "credits": 4,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23404",
+        "name": "Design and Analysis of Algorithms",
+        "credits": 3,
+        "category": "PCC"
+    },
+    {
+        "code": "SDC2",
+        "name": "Skill Development Course II",
+        "credits": 2,
+        "category": "SDC"
+    },
+    {
+        "code": "AUD2",
+        "name": "Audit Course II",
+        "credits": 0,
+        "category": "UC"
+    },
+    {
+        "code": "IOC1",
+        "name": "Industry Oriented Course I",
+        "credits": 1,
+        "category": "SDC"
+    }
+]

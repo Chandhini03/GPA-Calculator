@@ -1,0 +1,50 @@
+[
+    {
+        "code": "CS23601",
+        "name": "Cryptography and System Security",
+        "credits": 4,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23602",
+        "name": "Compiler Design",
+        "credits": 4,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23603",
+        "name": "Machine Learning",
+        "credits": 5,
+        "category": "PCC"
+    },
+    {
+        "code": "PE2",
+        "name": "Professional Elective II",
+        "credits": 3,
+        "category": "PEC"
+    },
+    {
+        "code": "PE3",
+        "name": "Professional Elective III",
+        "credits": 3,
+        "category": "PEC"
+    },
+    {
+        "code": "OE2",
+        "name": "Open Elective II",
+        "credits": 3,
+        "category": "OEC"
+    },
+    {
+        "code": "CS23U02",
+        "name": "Perspectives of Sustainability Development",
+        "credits": 3,
+        "category": "UC"
+    },
+    {
+        "code": "CS23604",
+        "name": "Creative and Innovative Project",
+        "credits": 2,
+        "category": "SDC"
+    }
+]

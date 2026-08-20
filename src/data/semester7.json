@@ -1,0 +1,20 @@
+[
+    {
+        "code": "ETC1",
+        "name": "Emerging Technology Course I",
+        "credits": 4,
+        "category": "ETC"
+    },
+    {
+        "code": "ETC2",
+        "name": "Emerging Technology Course II",
+        "credits": 3,
+        "category": "ETC"
+    },
+    {
+        "code": "PE4",
+        "name": "Professional Elective IV",
+        "credits": 3,
+        "category": "PEC"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "code": "EN23C01",
+        "name": "Foundation English",
+        "credits": 3,
+        "category": "HSMC"
+    },
+    {
+        "code": "MA23C01",
+        "name": "Matrices and Calculus",
+        "credits": 4,
+        "category": "BSC"
+    },
+    {
+        "code": "PH23C01",
+        "name": "Engineering Physics",
+        "credits": 4,
+        "category": "BSC"
+    },
+    {
+        "code": "EE23C02",
+        "name": "Fundamentals of Electrical and Electronics Engineering",
+        "credits": 3,
+        "category": "ESC"
+    },
+    {
+        "code": "CS23C04",
+        "name": "Programming in C",
+        "credits": 4,
+        "category": "ESC"
+    },
+    {
+        "code": "CS23101",
+        "name": "Computational Thinking",
+        "credits": 2,
+        "category": "SDC"
+    },
+    {
+        "code": "UC23H01",
+        "name": "Heritage of Tamils",
+        "credits": 1,
+        "category": "UC"
+    },
+    {
+        "code": "NSS",
+        "name": "NCC/NSS/NSO/YRC",
+        "credits": 0,
+        "category": "UC"
+    }
+]

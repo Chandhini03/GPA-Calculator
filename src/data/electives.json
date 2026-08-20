@@ -1,0 +1,290 @@
+{
+    "Professional Elective Courses": [
+        {
+            "code": "CS23001",
+            "name": "Exploratory Data Analysis"
+        },
+        {
+            "code": "CS23002",
+            "name": "Recommender Systems"
+        },
+        {
+            "code": "CS23003",
+            "name": "Data Warehousing"
+        },
+        {
+            "code": "CS23004",
+            "name": "Data Mining"
+        },
+        {
+            "code": "CS23005",
+            "name": "Business Analytics"
+        },
+        {
+            "code": "CS23006",
+            "name": "Image and Video Analytics"
+        },
+        {
+            "code": "CS23007",
+            "name": "Natural Language Processing"
+        },
+        {
+            "code": "CS23008",
+            "name": "Big Data Analytics"
+        },
+        {
+            "code": "CS23009",
+            "name": "Bio Informatics"
+        },
+        {
+            "code": "CS23010",
+            "name": "Web Technologies"
+        },
+        {
+            "code": "CS23011",
+            "name": "App Development"
+        },
+        {
+            "code": "CS23012",
+            "name": "Cloud Services Management"
+        },
+        {
+            "code": "CS23013",
+            "name": "UI and UX Design"
+        },
+        {
+            "code": "CS23014",
+            "name": "Software Testing and Automation"
+        },
+        {
+            "code": "CS23015",
+            "name": "Web Application Security"
+        },
+        {
+            "code": "CS23016",
+            "name": "DevOps"
+        },
+        {
+            "code": "CS23017",
+            "name": "Programming Paradigms"
+        },
+        {
+            "code": "CS23018",
+            "name": "Software Project Management"
+        },
+        {
+            "code": "CS23019",
+            "name": "Cloud Computing"
+        },
+        {
+            "code": "CS23020",
+            "name": "Virtualization"
+        },
+        {
+            "code": "CS23021",
+            "name": "Information Visualization"
+        },
+        {
+            "code": "CS23022",
+            "name": "Unix Internals"
+        },
+        {
+            "code": "CS23023",
+            "name": "Storage Technologies"
+        },
+        {
+            "code": "CS23024",
+            "name": "Software Defined Networks"
+        },
+        {
+            "code": "CS23025",
+            "name": "Stream Processing"
+        },
+        {
+            "code": "CS23026",
+            "name": "Security and Privacy in Cloud"
+        },
+        {
+            "code": "CS23027",
+            "name": "GPU Computing"
+        },
+        {
+            "code": "CS23028",
+            "name": "Ethical Hacking"
+        },
+        {
+            "code": "CS23029",
+            "name": "Digital and Mobile Forensics"
+        },
+        {
+            "code": "CS23030",
+            "name": "Social Network Security"
+        },
+        {
+            "code": "CS23031",
+            "name": "Modern Cryptography"
+        },
+        {
+            "code": "CS23032",
+            "name": "Engineering Secure Software Systems"
+        },
+        {
+            "code": "CS23033",
+            "name": "Cyber Security"
+        },
+        {
+            "code": "CS23034",
+            "name": "Network Security"
+        },
+        {
+            "code": "CS23035",
+            "name": "Information Security"
+        },
+        {
+            "code": "CS23036",
+            "name": "Mobile Networks"
+        },
+        {
+            "code": "CS23037",
+            "name": "Distributed Systems"
+        },
+        {
+            "code": "CS23038",
+            "name": "Multimedia and Animation"
+        },
+        {
+            "code": "CS23039",
+            "name": "Video Creation and Editing"
+        },
+        {
+            "code": "CS23040",
+            "name": "Game Theory"
+        },
+        {
+            "code": "CS23041",
+            "name": "Digital Marketing"
+        },
+        {
+            "code": "CS23042",
+            "name": "Visual Effects"
+        },
+        {
+            "code": "CS23043",
+            "name": "Game Development"
+        },
+        {
+            "code": "CS23044",
+            "name": "Graph Theory"
+        },
+        {
+            "code": "CS23045",
+            "name": "Image Processing"
+        },
+        {
+            "code": "CS23046",
+            "name": "Augmented Reality/Virtual Reality"
+        },
+        {
+            "code": "CS23047",
+            "name": "Robotic Process Automation"
+        },
+        {
+            "code": "CS23048",
+            "name": "Healthcare Analytics"
+        },
+        {
+            "code": "CS23049",
+            "name": "Large Language Models"
+        },
+        {
+            "code": "CS23050",
+            "name": "Quantum Computing"
+        },
+        {
+            "code": "CS23051",
+            "name": "Cryptocurrency and Block chain Technologies"
+        },
+        {
+            "code": "CS23052",
+            "name": "Metaverse"
+        },
+        {
+            "code": "CS23053",
+            "name": "3D Printing and Design"
+        },
+        {
+            "code": "CS23054",
+            "name": "Autonomous Vehicles"
+        },
+        {
+            "code": "CS23055",
+            "name": "Knowledge Engineering"
+        },
+        {
+            "code": "CS23056",
+            "name": "Soft Computing"
+        },
+        {
+            "code": "CS23057",
+            "name": "Deep Learning"
+        },
+        {
+            "code": "CS23058",
+            "name": "Text and Speech Analysis"
+        },
+        {
+            "code": "CS23059",
+            "name": "Optimization Techniques"
+        },
+        {
+            "code": "CS23060",
+            "name": "Social Network Analysis"
+        },
+        {
+            "code": "CS23061",
+            "name": "Cognitive Science"
+        },
+        {
+            "code": "CS23062",
+            "name": "Responsible AI"
+        },
+        {
+            "code": "CS23063",
+            "name": "Generative AI"
+        }
+    ],
+    "Emerging Technology Courses": [
+        {
+            "code": "CS23E01",
+            "name": "Embedded Systems and Internet of Things",
+            "credits": 4
+        },
+        {
+            "code": "CS23E02",
+            "name": "Artificial Intelligence",
+            "credits": 3
+        }
+    ],
+    "Open Elective Courses": [
+        {
+            "code": "CS23901",
+            "name": "Data Mining",
+            "credits": 3
+        },
+        {
+            "code": "CS23902",
+            "name": "Information Security",
+            "credits": 3
+        },
+        {
+            "code": "CS23903",
+            "name": "Software Project Management",
+            "credits": 3
+        },
+        {
+            "code": "CS23904",
+            "name": "Image Processing",
+            "credits": 3
+        }
+    ]
+}

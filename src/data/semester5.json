@@ -1,0 +1,56 @@
+[
+    {
+        "code": "CS23501",
+        "name": "Operating Systems",
+        "credits": 5,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23502",
+        "name": "Networks and Data Communication",
+        "credits": 5,
+        "category": "PCC"
+    },
+    {
+        "code": "CS23503",
+        "name": "Theory of Computation",
+        "credits": 3,
+        "category": "PCC"
+    },
+    {
+        "code": "PE1",
+        "name": "Professional Elective I",
+        "credits": 3,
+        "category": "PEC"
+    },
+    {
+        "code": "OE1",
+        "name": "Open Elective I",
+        "credits": 3,
+        "category": "OEC"
+    },
+    {
+        "code": "CS23L01",
+        "name": "Self Learning Course",
+        "credits": 1,
+        "category": "SLC"
+    },
+    {
+        "code": "IOC2",
+        "name": "Industry Oriented Course II",
+        "credits": 1,
+        "category": "SDC"
+    },
+    {
+        "code": "UC23E01",
+        "name": "Engineering Entrepreneurship Development",
+        "credits": 3,
+        "category": "UC"
+    },
+    {
+        "code": "SDC3",
+        "name": "Skill Development Course III",
+        "credits": 2,
+        "category": "SDC"
+    }
+]
